@@ -1,0 +1,70 @@
+Sınıflar (4): ['Hip-Hop', 'Rock', 'Electronic', 'Folk']
+Eğitim segmenti: 30086 | Doğrulama segmenti: 3769 | cihaz: cuda
+Model parametre sayısı: 1,304,996
+Epoch   1 | train loss 1.3756 acc 0.432 | val loss 0.8735 acc 0.598 (parça 0.615) | lr 1.0e-03 | 160s
+   -> en iyi model kaydedildi (val acc 0.598)
+Epoch   2 | train loss 1.1225 acc 0.570 | val loss 0.8388 acc 0.624 (parça 0.642) | lr 1.0e-03 | 154s
+   -> en iyi model kaydedildi (val acc 0.624)
+Epoch   3 | train loss 1.0821 acc 0.610 | val loss 0.7856 acc 0.688 (parça 0.710) | lr 1.0e-03 | 154s
+   -> en iyi model kaydedildi (val acc 0.688)
+Epoch   4 | train loss 1.0324 acc 0.674 | val loss 0.6660 acc 0.769 (parça 0.795) | lr 1.0e-03 | 153s
+   -> en iyi model kaydedildi (val acc 0.769)
+Epoch   5 | train loss 0.9962 acc 0.705 | val loss 0.7650 acc 0.716 (parça 0.735) | lr 1.0e-03 | 153s
+Epoch   6 | train loss 0.9664 acc 0.724 | val loss 0.6587 acc 0.757 (parça 0.782) | lr 1.0e-03 | 153s
+Epoch   7 | train loss 0.9733 acc 0.728 | val loss 0.7360 acc 0.747 (parça 0.780) | lr 1.0e-03 | 152s
+Epoch   8 | train loss 0.9399 acc 0.744 | val loss 0.6577 acc 0.784 (parça 0.807) | lr 1.0e-03 | 162s
+   -> en iyi model kaydedildi (val acc 0.784)
+Epoch   9 | train loss 0.9386 acc 0.744 | val loss 0.7406 acc 0.722 (parça 0.752) | lr 1.0e-03 | 150s
+Epoch  10 | train loss 0.9224 acc 0.756 | val loss 0.6345 acc 0.786 (parça 0.820) | lr 1.0e-03 | 184s
+   -> en iyi model kaydedildi (val acc 0.786)
+Epoch  11 | train loss 0.9226 acc 0.756 | val loss 0.6285 acc 0.769 (parça 0.790) | lr 1.0e-03 | 195s
+Epoch  12 | train loss 0.8924 acc 0.771 | val loss 0.6028 acc 0.787 (parça 0.815) | lr 1.0e-03 | 170s
+   -> en iyi model kaydedildi (val acc 0.787)
+Epoch  13 | train loss 0.9008 acc 0.773 | val loss 0.5977 acc 0.796 (parça 0.805) | lr 1.0e-03 | 179s
+   -> en iyi model kaydedildi (val acc 0.796)
+Epoch  14 | train loss 0.8971 acc 0.772 | val loss 0.6252 acc 0.780 (parça 0.797) | lr 1.0e-03 | 163s
+Epoch  15 | train loss 0.8751 acc 0.786 | val loss 0.5929 acc 0.796 (parça 0.810) | lr 1.0e-03 | 192s
+   -> en iyi model kaydedildi (val acc 0.796)
+Epoch  16 | train loss 0.8687 acc 0.787 | val loss 0.6289 acc 0.782 (parça 0.802) | lr 1.0e-03 | 175s
+Epoch  17 | train loss 0.8613 acc 0.789 | val loss 0.5735 acc 0.792 (parça 0.805) | lr 1.0e-03 | 187s
+Epoch  18 | train loss 0.8449 acc 0.798 | val loss 0.5914 acc 0.791 (parça 0.805) | lr 1.0e-03 | 184s
+Epoch  19 | train loss 0.8431 acc 0.800 | val loss 0.5987 acc 0.799 (parça 0.815) | lr 1.0e-03 | 186s
+   -> en iyi model kaydedildi (val acc 0.799)
+Epoch  20 | train loss 0.8483 acc 0.800 | val loss 0.6208 acc 0.790 (parça 0.820) | lr 1.0e-03 | 153s
+Epoch  21 | train loss 0.8353 acc 0.810 | val loss 0.5641 acc 0.804 (parça 0.830) | lr 1.0e-03 | 154s
+   -> en iyi model kaydedildi (val acc 0.804)
+Epoch  22 | train loss 0.8289 acc 0.808 | val loss 0.5848 acc 0.807 (parça 0.830) | lr 1.0e-03 | 152s
+   -> en iyi model kaydedildi (val acc 0.807)
+Epoch  23 | train loss 0.8174 acc 0.815 | val loss 0.5747 acc 0.807 (parça 0.833) | lr 1.0e-03 | 153s
+Epoch  24 | train loss 0.8158 acc 0.816 | val loss 0.5720 acc 0.799 (parça 0.828) | lr 1.0e-03 | 153s
+Epoch  25 | train loss 0.8052 acc 0.826 | val loss 0.5717 acc 0.798 (parça 0.833) | lr 1.0e-03 | 153s
+Epoch  26 | train loss 0.8035 acc 0.825 | val loss 0.5778 acc 0.808 (parça 0.823) | lr 1.0e-03 | 154s
+   -> en iyi model kaydedildi (val acc 0.808)
+Epoch  27 | train loss 0.7866 acc 0.830 | val loss 0.5853 acc 0.800 (parça 0.828) | lr 1.0e-03 | 153s
+Epoch  28 | train loss 0.8028 acc 0.830 | val loss 0.5736 acc 0.794 (parça 0.825) | lr 1.0e-03 | 153s
+Epoch  29 | train loss 0.7814 acc 0.833 | val loss 0.5850 acc 0.800 (parça 0.815) | lr 1.0e-03 | 153s
+Epoch  30 | train loss 0.7726 acc 0.836 | val loss 0.5968 acc 0.790 (parça 0.812) | lr 5.0e-04 | 153s
+Epoch  31 | train loss 0.7700 acc 0.849 | val loss 0.5713 acc 0.804 (parça 0.830) | lr 5.0e-04 | 150s
+Epoch  32 | train loss 0.7328 acc 0.863 | val loss 0.5896 acc 0.798 (parça 0.815) | lr 5.0e-04 | 148s
+Epoch  33 | train loss 0.7225 acc 0.864 | val loss 0.5877 acc 0.802 (parça 0.828) | lr 5.0e-04 | 149s
+Epoch  34 | train loss 0.7286 acc 0.867 | val loss 0.5619 acc 0.812 (parça 0.838) | lr 5.0e-04 | 153s
+   -> en iyi model kaydedildi (val acc 0.812)
+Epoch  35 | train loss 0.7334 acc 0.864 | val loss 0.5875 acc 0.802 (parça 0.825) | lr 5.0e-04 | 150s
+Epoch  36 | train loss 0.7232 acc 0.869 | val loss 0.5824 acc 0.802 (parça 0.838) | lr 5.0e-04 | 180s
+Epoch  37 | train loss 0.7072 acc 0.874 | val loss 0.5676 acc 0.809 (parça 0.835) | lr 5.0e-04 | 208s
+Epoch  38 | train loss 0.7149 acc 0.874 | val loss 0.5713 acc 0.805 (parça 0.833) | lr 2.5e-04 | 185s
+Epoch  39 | train loss 0.7177 acc 0.874 | val loss 0.5770 acc 0.804 (parça 0.840) | lr 2.5e-04 | 200s
+Epoch  40 | train loss 0.7090 acc 0.880 | val loss 0.5641 acc 0.809 (parça 0.838) | lr 2.5e-04 | 183s
+Epoch  41 | train loss 0.6889 acc 0.886 | val loss 0.5680 acc 0.811 (parça 0.838) | lr 2.5e-04 | 169s
+Epoch  42 | train loss 0.7026 acc 0.882 | val loss 0.5751 acc 0.804 (parça 0.843) | lr 1.3e-04 | 174s
+Epoch  43 | train loss 0.7030 acc 0.883 | val loss 0.5767 acc 0.807 (parça 0.840) | lr 1.3e-04 | 169s
+Epoch  44 | train loss 0.6886 acc 0.889 | val loss 0.5761 acc 0.807 (parça 0.845) | lr 1.3e-04 | 186s
+Epoch  45 | train loss 0.6960 acc 0.883 | val loss 0.5739 acc 0.808 (parça 0.838) | lr 1.3e-04 | 184s
+Epoch  46 | train loss 0.6909 acc 0.891 | val loss 0.5794 acc 0.807 (parça 0.833) | lr 6.3e-05 | 180s
+Epoch  47 | train loss 0.6799 acc 0.892 | val loss 0.5773 acc 0.807 (parça 0.838) | lr 6.3e-05 | 169s
+Epoch  48 | train loss 0.6825 acc 0.896 | val loss 0.5773 acc 0.808 (parça 0.835) | lr 6.3e-05 | 171s
+Epoch  49 | train loss 0.6783 acc 0.893 | val loss 0.5772 acc 0.808 (parça 0.835) | lr 6.3e-05 | 181s
+Erken durdurma: 15 epoch boyunca iyileşme yok.
+Eğitim bitti. En iyi doğrulama doğruluğu: 0.812
+Model: C:\Users\PC\Desktop\erdal proje\outputs\fma_4sinif_mixup_s42\best_model.pt
+Test sonuçları için: python evaluate.py --dataset fma_small --run fma_4sinif_mixup_s42

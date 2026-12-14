@@ -1,0 +1,38 @@
+Veri seti: fma_small | split: test | model: best (epoch 15)
+Segment sayısı: 7564 | Parça sayısı: 800
+
+SEGMENT (3 sn) doğruluğu : 0.5180
+PARÇA (30 sn) doğruluğu  : 0.5463
+
+--- Segment bazında rapor ---
+               precision    recall  f1-score   support
+
+   Electronic      0.625     0.676     0.649       943
+ Experimental      0.374     0.425     0.398       942
+         Folk      0.300     0.363     0.328       946
+      Hip-Hop      0.707     0.865     0.778       941
+ Instrumental      0.460     0.448     0.454       947
+International      0.605     0.565     0.584       947
+          Pop      0.403     0.231     0.294       951
+         Rock      0.657     0.576     0.613       947
+
+     accuracy                          0.518      7564
+    macro avg      0.516     0.518     0.512      7564
+ weighted avg      0.516     0.518     0.512      7564
+
+--- Parça bazında rapor ---
+               precision    recall  f1-score   support
+
+   Electronic      0.632     0.740     0.682       100
+ Experimental      0.421     0.450     0.435       100
+         Folk      0.299     0.380     0.335       100
+      Hip-Hop      0.703     0.900     0.789       100
+ Instrumental      0.511     0.470     0.490       100
+International      0.656     0.590     0.621       100
+          Pop      0.457     0.210     0.288       100
+         Rock      0.677     0.630     0.653       100
+
+     accuracy                          0.546       800
+    macro avg      0.544     0.546     0.537       800
+ weighted avg      0.544     0.546     0.537       800
+

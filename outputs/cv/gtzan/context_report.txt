@@ -1,0 +1,13 @@
+=== Doğrulama (karar için) ===
+baseline   parça 0.8480 ± 0.0228  katlar [0.86, 0.84, 0.88, 0.82, 0.84]
+rc3        parça 0.8600 ± 0.0308  fark +1.20 puan, katlar [1.0, 6.0, -6.0, 2.0, 3.0], kural GEÇTİ (kontrol, aday değil)
+ctx6       parça 0.8320 ± 0.0356  fark -1.60 puan, katlar [-2.0, 5.0, -6.0, -2.0, -3.0], kural geçmedi
+ctx6_gru   parça 0.8420 ± 0.0303  fark -0.60 puan, katlar [0.0, 2.0, -6.0, -2.0, 3.0], kural geçmedi
+
+=== Test (yalnızca rapor; 5 kat) ===
+baseline   segment 0.7982 ± 0.0252  parça 0.8498 ± 0.0287
+rc3        pencere 0.8058 ± 0.0188  parça 0.8508 ± 0.0307  katlar [0.89, 0.825, 0.82, 0.875, 0.844]  (yalnız baseline doğru 33, yalnız rc3 doğru 34, McNemar p=1.000)
+ctx6       pencere 0.7692 ± 0.0197  parça 0.8108 ± 0.0331  katlar [0.86, 0.79, 0.775, 0.825, 0.804]  (yalnız baseline doğru 69, yalnız ctx6 doğru 30, McNemar p=0.000)
+ctx6_gru   pencere 0.7952 ± 0.0135  parça 0.8278 ± 0.0144  katlar [0.85, 0.815, 0.815, 0.83, 0.829]  (yalnız baseline doğru 60, yalnız ctx6_gru doğru 38, McNemar p=0.033)
+
+KARAR: başarısız -> eski ayarlar (3 sn, GRU yok)

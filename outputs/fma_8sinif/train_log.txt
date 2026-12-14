@@ -1,0 +1,42 @@
+Sınıflar (8): ['Electronic', 'Experimental', 'Folk', 'Hip-Hop', 'Instrumental', 'International', 'Pop', 'Rock']
+Eğitim segmenti: 60188 | Doğrulama segmenti: 7544 | cihaz: cuda
+Model parametre sayısı: 1,306,024
+Epoch   1 | train loss 2.0126 acc 0.253 | val loss 1.7534 acc 0.349 (parça 0.361) | lr 1.0e-03 | 131s
+   -> en iyi model kaydedildi (val acc 0.349)
+Epoch   2 | train loss 1.8196 acc 0.346 | val loss 1.5969 acc 0.439 (parça 0.480) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.439)
+Epoch   3 | train loss 1.7451 acc 0.402 | val loss 1.5241 acc 0.466 (parça 0.495) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.466)
+Epoch   4 | train loss 1.6777 acc 0.450 | val loss 1.4320 acc 0.515 (parça 0.550) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.515)
+Epoch   5 | train loss 1.6307 acc 0.478 | val loss 1.3713 acc 0.545 (parça 0.576) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.545)
+Epoch   6 | train loss 1.5904 acc 0.503 | val loss 1.3248 acc 0.558 (parça 0.603) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.558)
+Epoch   7 | train loss 1.5619 acc 0.518 | val loss 1.2938 acc 0.577 (parça 0.611) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.577)
+Epoch   8 | train loss 1.5289 acc 0.532 | val loss 1.3297 acc 0.541 (parça 0.588) | lr 1.0e-03 | 96s
+Epoch   9 | train loss 1.4995 acc 0.545 | val loss 1.2476 acc 0.575 (parça 0.614) | lr 1.0e-03 | 96s
+Epoch  10 | train loss 1.4743 acc 0.558 | val loss 1.2562 acc 0.572 (parça 0.601) | lr 1.0e-03 | 96s
+Epoch  11 | train loss 1.4484 acc 0.569 | val loss 1.2190 acc 0.588 (parça 0.626) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.588)
+Epoch  12 | train loss 1.4298 acc 0.579 | val loss 1.2384 acc 0.588 (parça 0.624) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.588)
+Epoch  13 | train loss 1.4048 acc 0.589 | val loss 1.2482 acc 0.571 (parça 0.606) | lr 1.0e-03 | 96s
+Epoch  14 | train loss 1.3907 acc 0.595 | val loss 1.2725 acc 0.558 (parça 0.589) | lr 1.0e-03 | 96s
+Epoch  15 | train loss 1.3736 acc 0.603 | val loss 1.2373 acc 0.589 (parça 0.640) | lr 1.0e-03 | 96s
+   -> en iyi model kaydedildi (val acc 0.589)
+Epoch  16 | train loss 1.3538 acc 0.611 | val loss 1.2711 acc 0.561 (parça 0.586) | lr 1.0e-03 | 96s
+Epoch  17 | train loss 1.3423 acc 0.617 | val loss 1.2397 acc 0.578 (parça 0.614) | lr 1.0e-03 | 96s
+Epoch  18 | train loss 1.3294 acc 0.624 | val loss 1.2353 acc 0.574 (parça 0.613) | lr 1.0e-03 | 96s
+Epoch  19 | train loss 1.3145 acc 0.629 | val loss 1.2415 acc 0.578 (parça 0.621) | lr 5.0e-04 | 96s
+Epoch  20 | train loss 1.2726 acc 0.649 | val loss 1.2384 acc 0.580 (parça 0.629) | lr 5.0e-04 | 96s
+Epoch  21 | train loss 1.2594 acc 0.656 | val loss 1.2500 acc 0.570 (parça 0.610) | lr 5.0e-04 | 96s
+Epoch  22 | train loss 1.2429 acc 0.663 | val loss 1.2294 acc 0.585 (parça 0.625) | lr 5.0e-04 | 96s
+Epoch  23 | train loss 1.2364 acc 0.667 | val loss 1.2287 acc 0.580 (parça 0.615) | lr 2.5e-04 | 96s
+Epoch  24 | train loss 1.2150 acc 0.677 | val loss 1.2551 acc 0.569 (parça 0.619) | lr 2.5e-04 | 96s
+Epoch  25 | train loss 1.1995 acc 0.683 | val loss 1.2684 acc 0.574 (parça 0.615) | lr 2.5e-04 | 96s
+Erken durdurma: 10 epoch boyunca iyileşme yok.
+Eğitim bitti. En iyi doğrulama doğruluğu: 0.589
+Model: C:\Users\PC\Desktop\erdal proje\outputs\fma_8sinif\best_model.pt
+Test sonuçları için: python evaluate.py --dataset fma_small --run fma_8sinif

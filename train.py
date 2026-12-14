@@ -71,13 +71,18 @@ def main():
     ap.add_argument("--width", type=int, default=32, help="ilk katmandaki kanal sayısı")
     ap.add_argument("--patience", type=int, default=10, help="erken durdurma sabrı")
     ap.add_argument("--no-augment", action="store_true", help="SpecAugment kapat")
+    ap.add_argument("--mixup", type=float, default=0.0,
+                    help="mixup alfa değeri (ör. 0.2); 0 = kapalı. İki örneği ve etiketlerini "
+                         "karıştırarak ezberlemeyi azaltır")
+    ap.add_argument("--seed", type=int, default=config.SEED,
+                    help="rastgelelik tohumu (ensemble için farklı seed'lerle eğitin)")
     ap.add_argument("--disk", action="store_true", help="veriyi RAM'e yükleme (büyük FMA için)")
     ap.add_argument("--threads", type=int, default=os.cpu_count())
     ap.add_argument("--resume", action="store_true",
                     help="last_model.pt'den kaldığı yerden devam et")
     args = ap.parse_args()
 
-    set_seed(config.SEED)
+    set_seed(args.seed)
     torch.set_num_threads(args.threads)
     device = get_device()
 
@@ -127,6 +132,8 @@ def main():
             "epoch": epoch,
             "val_acc": val_acc,
             "dataset": args.dataset,
+            "seed": args.seed,
+            "mixup": args.mixup,
         }
 
     if args.resume:
@@ -152,8 +159,17 @@ def main():
                 xb = spec_augment(xb)
             xb, yb = xb.to(device), torch.from_numpy(yb_np).to(device)
 
-            logits = model(xb)
-            loss = criterion(logits, yb)
+            if args.mixup > 0:
+                # mixup: x = λ·x_i + (1-λ)·x_j, kayıp da aynı oranda iki etikete bölünür
+                lam = float(np.random.beta(args.mixup, args.mixup))
+                lam = max(lam, 1 - lam)  # baskın örnek her zaman ilk etiket olsun
+                perm = torch.randperm(len(yb), device=device)
+                xb = lam * xb + (1 - lam) * xb[perm]
+                logits = model(xb)
+                loss = lam * criterion(logits, yb) + (1 - lam) * criterion(logits, yb[perm])
+            else:
+                logits = model(xb)
+                loss = criterion(logits, yb)
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()

@@ -1,0 +1,37 @@
+Namespace(dataset='fma_small', features=None, run='fma8_v2_c', arch='res', width=32, epochs=40, batch_size=64, lr=0.001, weight_decay=0.01, ema=0.999, mixup=0.0, random_crop=False, seed=42, max_steps=0, resume=True)
+parametre 2,918,664 | cihaz cuda
+Epoch   1 | train 3.3039 acc 0.156 | val 2.0760 seg 0.1312 parça 0.1263 | lr 1.0e-03 | 265s
+Epoch   2 | train 2.0039 acc 0.224 | val 2.0944 seg 0.1416 parça 0.1350 | lr 1.0e-03 | 248s
+Epoch   3 | train 1.9144 acc 0.282 | val 2.1072 seg 0.1726 parça 0.1600 | lr 9.9e-04 | 250s
+Epoch   4 | train 1.8488 acc 0.323 | val 2.0020 seg 0.2044 parça 0.1963 | lr 9.9e-04 | 247s
+Epoch   5 | train 1.8127 acc 0.348 | val 1.8466 seg 0.2945 parça 0.3075 | lr 9.7e-04 | 248s
+Epoch   6 | train 1.7854 acc 0.371 | val 1.7227 seg 0.3814 parça 0.3950 | lr 9.6e-04 | 246s
+Epoch   7 | train 1.7545 acc 0.394 | val 1.6275 seg 0.4337 parça 0.4550 | lr 9.4e-04 | 246s
+Epoch   8 | train 1.7251 acc 0.421 | val 1.5512 seg 0.4901 parça 0.5200 | lr 9.2e-04 | 249s
+Epoch   9 | train 1.6764 acc 0.452 | val 1.4873 seg 0.5319 parça 0.5713 | lr 9.0e-04 | 248s
+Epoch  10 | train 1.6330 acc 0.480 | val 1.4175 seg 0.5496 parça 0.5850 | lr 8.7e-04 | 248s
+Epoch  11 | train 1.5970 acc 0.498 | val 1.3708 seg 0.5600 parça 0.6025 | lr 8.5e-04 | 250s
+Epoch  12 | train 1.5667 acc 0.513 | val 1.3420 seg 0.5635 parça 0.6038 | lr 8.2e-04 | 247s
+Epoch  13 | train 1.5383 acc 0.529 | val 1.3227 seg 0.5673 parça 0.6125 | lr 7.8e-04 | 246s
+Epoch  14 | train 1.5127 acc 0.540 | val 1.3035 seg 0.5669 parça 0.6112 | lr 7.5e-04 | 240s
+Epoch  15 | train 1.4831 acc 0.553 | val 1.2865 seg 0.5721 parça 0.6188 | lr 7.1e-04 | 240s
+Epoch  16 | train 1.4666 acc 0.564 | val 1.2678 seg 0.5742 parça 0.6200 | lr 6.8e-04 | 239s
+Epoch  17 | train 1.4443 acc 0.570 | val 1.2573 seg 0.5752 parça 0.6275 | lr 6.4e-04 | 248s
+Epoch  18 | train 1.4229 acc 0.585 | val 1.2484 seg 0.5794 parça 0.6312 | lr 6.0e-04 | 248s
+Epoch  19 | train 1.4057 acc 0.588 | val 1.2449 seg 0.5793 parça 0.6300 | lr 5.6e-04 | 250s
+Epoch  20 | train 1.3874 acc 0.599 | val 1.2380 seg 0.5794 parça 0.6300 | lr 5.2e-04 | 249s
+Epoch  21 | train 1.3688 acc 0.608 | val 1.2371 seg 0.5813 parça 0.6275 | lr 4.8e-04 | 249s
+Epoch  22 | train 1.3527 acc 0.614 | val 1.2407 seg 0.5785 parça 0.6150 | lr 4.4e-04 | 247s
+Epoch  23 | train 1.3359 acc 0.621 | val 1.2402 seg 0.5774 parça 0.6200 | lr 4.0e-04 | 247s
+Epoch  24 | train 1.3257 acc 0.627 | val 1.2396 seg 0.5801 parça 0.6212 | lr 3.6e-04 | 247s
+Epoch  25 | train 1.3044 acc 0.635 | val 1.2406 seg 0.5823 parça 0.6262 | lr 3.2e-04 | 248s
+Epoch  26 | train 1.2961 acc 0.641 | val 1.2450 seg 0.5798 parça 0.6262 | lr 2.9e-04 | 249s
+Epoch  27 | train 1.2829 acc 0.647 | val 1.2476 seg 0.5791 parça 0.6225 | lr 2.5e-04 | 247s
+Epoch  28 | train 1.2694 acc 0.652 | val 1.2539 seg 0.5757 parça 0.6262 | lr 2.2e-04 | 231s
+Epoch  29 | train 1.2578 acc 0.658 | val 1.2566 seg 0.5733 parça 0.6300 | lr 1.8e-04 | 248s
+Epoch  30 | train 1.2447 acc 0.664 | val 1.2581 seg 0.5746 parça 0.6312 | lr 1.5e-04 | 251s
+Epoch  31 | train 1.2358 acc 0.667 | val 1.2613 seg 0.5766 parça 0.6250 | lr 1.3e-04 | 241s
+Epoch  32 | train 1.2284 acc 0.672 | val 1.2644 seg 0.5778 parça 0.6212 | lr 1.0e-04 | 256s
+Epoch  33 | train 1.2206 acc 0.674 | val 1.2691 seg 0.5753 parça 0.6212 | lr 7.7e-05 | 250s
+Epoch  34 | train 1.2126 acc 0.678 | val 1.2767 seg 0.5721 parça 0.6188 | lr 5.7e-05 | 247s
+Epoch  35 | train 1.2102 acc 0.680 | val 1.2764 seg 0.5714 parça 0.6200 | lr 4.0e-05 | 288s

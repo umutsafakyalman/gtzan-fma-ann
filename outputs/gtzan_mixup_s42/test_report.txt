@@ -1,0 +1,42 @@
+Veri seti: gtzan | split: test | model: best (epoch 78)
+Segment sayısı: 1000 | Parça sayısı: 100
+
+SEGMENT (3 sn) doğruluğu : 0.8010
+PARÇA (30 sn) doğruluğu  : 0.8500
+
+--- Segment bazında rapor ---
+              precision    recall  f1-score   support
+
+       blues      0.956     0.870     0.911       100
+   classical      0.907     0.970     0.937       100
+     country      0.775     0.930     0.845       100
+       disco      0.829     0.580     0.682       100
+      hiphop      0.742     0.950     0.833       100
+        jazz      0.926     0.870     0.897       100
+       metal      0.964     0.800     0.874       100
+         pop      0.510     0.730     0.601       100
+      reggae      0.884     0.760     0.817       100
+        rock      0.705     0.550     0.618       100
+
+    accuracy                          0.801      1000
+   macro avg      0.820     0.801     0.802      1000
+weighted avg      0.820     0.801     0.802      1000
+
+--- Parça bazında rapor ---
+              precision    recall  f1-score   support
+
+       blues      1.000     0.900     0.947        10
+   classical      0.909     1.000     0.952        10
+     country      0.833     1.000     0.909        10
+       disco      0.857     0.600     0.706        10
+      hiphop      0.769     1.000     0.870        10
+        jazz      1.000     0.900     0.947        10
+       metal      1.000     0.900     0.947        10
+         pop      0.500     0.700     0.583        10
+      reggae      1.000     0.800     0.889        10
+        rock      0.875     0.700     0.778        10
+
+    accuracy                          0.850       100
+   macro avg      0.874     0.850     0.853       100
+weighted avg      0.874     0.850     0.853       100
+

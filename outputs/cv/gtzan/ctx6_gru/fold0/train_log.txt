@@ -1,0 +1,58 @@
+Sınıflar (10): ['blues', 'classical', 'country', 'disco', 'hiphop', 'jazz', 'metal', 'pop', 'reggae', 'rock']
+girdi 6 sn | temporal gru | batch 32 | cihaz: cuda | eğitim parça 699 / val 100 | parametre 1,799,594
+Epoch   1 | train 2.2521 acc 0.207 | val 1.7597 acc 0.339 (parça 0.330) | lr 1.0e-03 | 15s
+Epoch   2 | train 1.9528 acc 0.305 | val 1.5676 acc 0.395 (parça 0.420) | lr 1.0e-03 | 13s
+Epoch   3 | train 1.8080 acc 0.387 | val 1.4630 acc 0.482 (parça 0.480) | lr 1.0e-03 | 13s
+Epoch   4 | train 1.7570 acc 0.421 | val 1.3954 acc 0.495 (parça 0.500) | lr 1.0e-03 | 13s
+Epoch   5 | train 1.6724 acc 0.452 | val 1.3604 acc 0.501 (parça 0.510) | lr 1.0e-03 | 13s
+Epoch   6 | train 1.6475 acc 0.464 | val 1.2701 acc 0.568 (parça 0.590) | lr 1.0e-03 | 13s
+Epoch   7 | train 1.6043 acc 0.493 | val 1.2341 acc 0.549 (parça 0.570) | lr 1.0e-03 | 13s
+Epoch   8 | train 1.5591 acc 0.514 | val 1.4405 acc 0.445 (parça 0.440) | lr 1.0e-03 | 13s
+Epoch   9 | train 1.5301 acc 0.537 | val 1.0217 acc 0.694 (parça 0.740) | lr 1.0e-03 | 13s
+Epoch  10 | train 1.5260 acc 0.545 | val 1.1398 acc 0.618 (parça 0.650) | lr 1.0e-03 | 13s
+Epoch  11 | train 1.4743 acc 0.562 | val 1.0745 acc 0.627 (parça 0.670) | lr 1.0e-03 | 13s
+Epoch  12 | train 1.4398 acc 0.587 | val 1.1230 acc 0.617 (parça 0.640) | lr 1.0e-03 | 13s
+Epoch  13 | train 1.4497 acc 0.581 | val 1.1164 acc 0.604 (parça 0.640) | lr 5.0e-04 | 13s
+Epoch  14 | train 1.3766 acc 0.623 | val 0.9249 acc 0.710 (parça 0.770) | lr 5.0e-04 | 13s
+Epoch  15 | train 1.3508 acc 0.646 | val 0.8728 acc 0.709 (parça 0.750) | lr 5.0e-04 | 13s
+Epoch  16 | train 1.2983 acc 0.661 | val 0.8241 acc 0.741 (parça 0.780) | lr 5.0e-04 | 13s
+Epoch  17 | train 1.3100 acc 0.659 | val 0.8170 acc 0.725 (parça 0.750) | lr 5.0e-04 | 13s
+Epoch  18 | train 1.2847 acc 0.665 | val 0.8623 acc 0.726 (parça 0.780) | lr 5.0e-04 | 13s
+Epoch  19 | train 1.2591 acc 0.679 | val 0.8897 acc 0.695 (parça 0.740) | lr 5.0e-04 | 13s
+Epoch  20 | train 1.2293 acc 0.708 | val 0.7619 acc 0.746 (parça 0.800) | lr 5.0e-04 | 13s
+Epoch  21 | train 1.2545 acc 0.682 | val 0.8677 acc 0.693 (parça 0.730) | lr 5.0e-04 | 13s
+Epoch  22 | train 1.2090 acc 0.706 | val 0.8840 acc 0.687 (parça 0.740) | lr 5.0e-04 | 13s
+Epoch  23 | train 1.1908 acc 0.706 | val 0.7863 acc 0.734 (parça 0.790) | lr 5.0e-04 | 13s
+Epoch  24 | train 1.1780 acc 0.718 | val 0.7731 acc 0.740 (parça 0.800) | lr 2.5e-04 | 13s
+Epoch  25 | train 1.1257 acc 0.745 | val 0.6979 acc 0.782 (parça 0.820) | lr 2.5e-04 | 13s
+Epoch  26 | train 1.1288 acc 0.738 | val 0.6671 acc 0.809 (parça 0.840) | lr 2.5e-04 | 13s
+Epoch  27 | train 1.1198 acc 0.747 | val 0.7573 acc 0.760 (parça 0.800) | lr 2.5e-04 | 13s
+Epoch  28 | train 1.0812 acc 0.767 | val 0.6787 acc 0.778 (parça 0.820) | lr 2.5e-04 | 13s
+Epoch  29 | train 1.0957 acc 0.753 | val 0.6586 acc 0.805 (parça 0.860) | lr 2.5e-04 | 13s
+Epoch  30 | train 1.0558 acc 0.774 | val 0.6587 acc 0.785 (parça 0.840) | lr 1.3e-04 | 13s
+Epoch  31 | train 1.0468 acc 0.782 | val 0.6424 acc 0.801 (parça 0.850) | lr 1.3e-04 | 13s
+Epoch  32 | train 1.0222 acc 0.793 | val 0.6351 acc 0.800 (parça 0.860) | lr 1.3e-04 | 13s
+Epoch  33 | train 1.0198 acc 0.792 | val 0.6748 acc 0.782 (parça 0.790) | lr 1.3e-04 | 13s
+Epoch  34 | train 1.0190 acc 0.797 | val 0.6417 acc 0.808 (parça 0.840) | lr 6.3e-05 | 13s
+Epoch  35 | train 1.0244 acc 0.794 | val 0.6556 acc 0.799 (parça 0.840) | lr 6.3e-05 | 13s
+Epoch  36 | train 0.9998 acc 0.804 | val 0.6251 acc 0.810 (parça 0.840) | lr 6.3e-05 | 13s
+Epoch  37 | train 1.0051 acc 0.805 | val 0.6233 acc 0.806 (parça 0.820) | lr 6.3e-05 | 13s
+Epoch  38 | train 0.9923 acc 0.812 | val 0.6172 acc 0.815 (parça 0.860) | lr 6.3e-05 | 13s
+Epoch  39 | train 0.9828 acc 0.811 | val 0.6280 acc 0.794 (parça 0.840) | lr 6.3e-05 | 13s
+Epoch  40 | train 0.9885 acc 0.812 | val 0.6192 acc 0.801 (parça 0.840) | lr 6.3e-05 | 13s
+Epoch  41 | train 0.9859 acc 0.812 | val 0.6517 acc 0.784 (parça 0.820) | lr 6.3e-05 | 13s
+Epoch  42 | train 0.9886 acc 0.818 | val 0.6097 acc 0.806 (parça 0.840) | lr 3.1e-05 | 13s
+Epoch  43 | train 0.9860 acc 0.815 | val 0.6089 acc 0.806 (parça 0.850) | lr 3.1e-05 | 13s
+Epoch  44 | train 0.9588 acc 0.825 | val 0.6253 acc 0.801 (parça 0.830) | lr 3.1e-05 | 13s
+Epoch  45 | train 0.9727 acc 0.818 | val 0.6349 acc 0.801 (parça 0.830) | lr 3.1e-05 | 13s
+Epoch  46 | train 0.9735 acc 0.822 | val 0.6151 acc 0.808 (parça 0.830) | lr 1.6e-05 | 13s
+Epoch  47 | train 0.9756 acc 0.823 | val 0.6207 acc 0.804 (parça 0.850) | lr 1.6e-05 | 13s
+Epoch  48 | train 0.9669 acc 0.823 | val 0.6282 acc 0.796 (parça 0.840) | lr 1.6e-05 | 13s
+Epoch  49 | train 0.9559 acc 0.833 | val 0.6318 acc 0.796 (parça 0.850) | lr 1.6e-05 | 13s
+Epoch  50 | train 0.9736 acc 0.818 | val 0.6395 acc 0.799 (parça 0.830) | lr 7.8e-06 | 13s
+Epoch  51 | train 0.9531 acc 0.826 | val 0.6162 acc 0.801 (parça 0.850) | lr 7.8e-06 | 13s
+Epoch  52 | train 0.9649 acc 0.821 | val 0.6187 acc 0.806 (parça 0.850) | lr 7.8e-06 | 13s
+Epoch  53 | train 0.9645 acc 0.821 | val 0.6253 acc 0.809 (parça 0.840) | lr 7.8e-06 | 13s
+Eğitim bitti. En iyi val 0.815
+val NLL 0.6172 pencere 0.8154 parça 0.8600
+test NLL 0.6292 pencere 0.7953 parça 0.8500

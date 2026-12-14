@@ -1,0 +1,79 @@
+Sınıflar (10): ['blues', 'classical', 'country', 'disco', 'hiphop', 'jazz', 'metal', 'pop', 'reggae', 'rock']
+Eğitim segmenti: 6995 | Doğrulama segmenti: 999 | cihaz: cuda
+Model parametre sayısı: 1,306,538
+Epoch   1 | train loss 2.6790 acc 0.162 | val loss 2.1266 acc 0.248 (parça 0.260) | lr 1.0e-03 | 14s
+   -> en iyi model kaydedildi (val acc 0.248)
+Epoch   2 | train loss 2.1539 acc 0.211 | val loss 1.8734 acc 0.321 (parça 0.300) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.321)
+Epoch   3 | train loss 1.9996 acc 0.286 | val loss 1.6853 acc 0.423 (parça 0.490) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.423)
+Epoch   4 | train loss 1.9333 acc 0.315 | val loss 1.5851 acc 0.441 (parça 0.460) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.441)
+Epoch   5 | train loss 1.8841 acc 0.340 | val loss 1.5164 acc 0.476 (parça 0.550) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.476)
+Epoch   6 | train loss 1.8426 acc 0.370 | val loss 1.4445 acc 0.472 (parça 0.520) | lr 1.0e-03 | 11s
+Epoch   7 | train loss 1.7908 acc 0.394 | val loss 1.3586 acc 0.496 (parça 0.530) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.496)
+Epoch   8 | train loss 1.7454 acc 0.416 | val loss 1.3080 acc 0.517 (parça 0.570) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.517)
+Epoch   9 | train loss 1.7066 acc 0.442 | val loss 1.2714 acc 0.549 (parça 0.590) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.549)
+Epoch  10 | train loss 1.6739 acc 0.455 | val loss 1.2230 acc 0.565 (parça 0.600) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.565)
+Epoch  11 | train loss 1.6517 acc 0.474 | val loss 1.2050 acc 0.565 (parça 0.580) | lr 1.0e-03 | 11s
+Epoch  12 | train loss 1.6158 acc 0.489 | val loss 1.2230 acc 0.521 (parça 0.560) | lr 1.0e-03 | 11s
+Epoch  13 | train loss 1.5972 acc 0.505 | val loss 1.0983 acc 0.630 (parça 0.710) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.630)
+Epoch  14 | train loss 1.5703 acc 0.525 | val loss 1.0894 acc 0.631 (parça 0.720) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.631)
+Epoch  15 | train loss 1.5276 acc 0.542 | val loss 1.0736 acc 0.634 (parça 0.680) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.634)
+Epoch  16 | train loss 1.4947 acc 0.562 | val loss 0.9873 acc 0.679 (parça 0.720) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.679)
+Epoch  17 | train loss 1.4890 acc 0.575 | val loss 1.0183 acc 0.652 (parça 0.690) | lr 1.0e-03 | 11s
+Epoch  18 | train loss 1.4475 acc 0.593 | val loss 0.9785 acc 0.655 (parça 0.690) | lr 1.0e-03 | 11s
+Epoch  19 | train loss 1.4285 acc 0.607 | val loss 0.9495 acc 0.719 (parça 0.820) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.719)
+Epoch  20 | train loss 1.4001 acc 0.623 | val loss 0.8897 acc 0.721 (parça 0.830) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.721)
+Epoch  21 | train loss 1.3884 acc 0.627 | val loss 1.0495 acc 0.640 (parça 0.690) | lr 1.0e-03 | 11s
+Epoch  22 | train loss 1.3403 acc 0.657 | val loss 0.8830 acc 0.698 (parça 0.740) | lr 1.0e-03 | 11s
+Epoch  23 | train loss 1.3338 acc 0.652 | val loss 0.8079 acc 0.753 (parça 0.820) | lr 1.0e-03 | 11s
+   -> en iyi model kaydedildi (val acc 0.753)
+Epoch  24 | train loss 1.3149 acc 0.658 | val loss 0.9085 acc 0.701 (parça 0.750) | lr 1.0e-03 | 11s
+Epoch  25 | train loss 1.2804 acc 0.677 | val loss 0.8010 acc 0.730 (parça 0.800) | lr 1.0e-03 | 11s
+Epoch  26 | train loss 1.2656 acc 0.689 | val loss 0.7640 acc 0.751 (parça 0.800) | lr 1.0e-03 | 11s
+Epoch  27 | train loss 1.2379 acc 0.695 | val loss 0.8393 acc 0.714 (parça 0.800) | lr 5.0e-04 | 11s
+Epoch  28 | train loss 1.1867 acc 0.723 | val loss 0.6972 acc 0.787 (parça 0.860) | lr 5.0e-04 | 11s
+   -> en iyi model kaydedildi (val acc 0.787)
+Epoch  29 | train loss 1.1717 acc 0.737 | val loss 0.7168 acc 0.759 (parça 0.850) | lr 5.0e-04 | 11s
+Epoch  30 | train loss 1.1645 acc 0.745 | val loss 0.7077 acc 0.752 (parça 0.840) | lr 5.0e-04 | 11s
+Epoch  31 | train loss 1.1419 acc 0.751 | val loss 0.6645 acc 0.784 (parça 0.870) | lr 5.0e-04 | 11s
+Epoch  32 | train loss 1.1282 acc 0.758 | val loss 0.7699 acc 0.761 (parça 0.800) | lr 2.5e-04 | 11s
+Epoch  33 | train loss 1.0951 acc 0.772 | val loss 0.6781 acc 0.778 (parça 0.840) | lr 2.5e-04 | 11s
+Epoch  34 | train loss 1.0807 acc 0.781 | val loss 0.6983 acc 0.775 (parça 0.820) | lr 2.5e-04 | 11s
+Epoch  35 | train loss 1.0617 acc 0.792 | val loss 0.6480 acc 0.784 (parça 0.860) | lr 2.5e-04 | 11s
+Epoch  36 | train loss 1.0706 acc 0.782 | val loss 0.6571 acc 0.791 (parça 0.870) | lr 2.5e-04 | 11s
+   -> en iyi model kaydedildi (val acc 0.791)
+Epoch  37 | train loss 1.0637 acc 0.784 | val loss 0.6615 acc 0.774 (parça 0.850) | lr 2.5e-04 | 11s
+Epoch  38 | train loss 1.0562 acc 0.790 | val loss 0.6561 acc 0.795 (parça 0.840) | lr 2.5e-04 | 11s
+   -> en iyi model kaydedildi (val acc 0.795)
+Epoch  39 | train loss 1.0444 acc 0.801 | val loss 0.6761 acc 0.782 (parça 0.870) | lr 2.5e-04 | 11s
+Epoch  40 | train loss 1.0436 acc 0.798 | val loss 0.6939 acc 0.774 (parça 0.850) | lr 2.5e-04 | 11s
+Epoch  41 | train loss 1.0363 acc 0.800 | val loss 0.6665 acc 0.782 (parça 0.850) | lr 2.5e-04 | 11s
+Epoch  42 | train loss 1.0253 acc 0.804 | val loss 0.6591 acc 0.785 (parça 0.870) | lr 1.3e-04 | 11s
+Epoch  43 | train loss 1.0083 acc 0.817 | val loss 0.6531 acc 0.786 (parça 0.840) | lr 1.3e-04 | 11s
+Epoch  44 | train loss 1.0099 acc 0.812 | val loss 0.6476 acc 0.791 (parça 0.870) | lr 1.3e-04 | 11s
+Epoch  45 | train loss 1.0033 acc 0.821 | val loss 0.6668 acc 0.785 (parça 0.850) | lr 1.3e-04 | 11s
+Epoch  46 | train loss 0.9934 acc 0.822 | val loss 0.6571 acc 0.793 (parça 0.860) | lr 6.3e-05 | 11s
+Epoch  47 | train loss 0.9924 acc 0.821 | val loss 0.6493 acc 0.795 (parça 0.870) | lr 6.3e-05 | 11s
+Epoch  48 | train loss 0.9954 acc 0.821 | val loss 0.6436 acc 0.793 (parça 0.880) | lr 6.3e-05 | 11s
+Epoch  49 | train loss 0.9823 acc 0.822 | val loss 0.6488 acc 0.795 (parça 0.860) | lr 6.3e-05 | 11s
+Epoch  50 | train loss 0.9887 acc 0.825 | val loss 0.6584 acc 0.787 (parça 0.860) | lr 3.1e-05 | 11s
+Epoch  51 | train loss 0.9759 acc 0.831 | val loss 0.6447 acc 0.793 (parça 0.870) | lr 3.1e-05 | 11s
+Epoch  52 | train loss 0.9827 acc 0.826 | val loss 0.6379 acc 0.793 (parça 0.860) | lr 3.1e-05 | 11s
+Epoch  53 | train loss 0.9790 acc 0.831 | val loss 0.6442 acc 0.792 (parça 0.870) | lr 3.1e-05 | 11s
+Erken durdurma: 15 epoch boyunca iyileşme yok.
+Eğitim bitti. En iyi doğrulama doğruluğu: 0.795
+Model: C:\Users\PC\Desktop\erdal proje\outputs\cv\gtzan\baseline\fold4\best_model.pt
+Test sonuçları için: python evaluate.py --dataset gtzan

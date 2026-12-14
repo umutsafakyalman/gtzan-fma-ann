@@ -1,0 +1,43 @@
+Namespace(dataset='fma_small', features=None, run='fma8_v2_a1', arch='cnn', width=32, epochs=40, batch_size=64, lr=0.001, weight_decay=0.01, ema=0.999, mixup=0.0, random_crop=False, seed=42, max_steps=0, resume=True)
+parametre 1,306,024 | cihaz cuda
+Epoch   1 | train 2.5670 acc 0.200 | val 2.1087 seg 0.1253 parça 0.1250 | lr 1.0e-03 | 98s
+Epoch   2 | train 1.8816 acc 0.305 | val 2.2029 seg 0.1277 parça 0.1288 | lr 1.0e-03 | 96s
+Epoch   3 | train 1.7895 acc 0.364 | val 2.3155 seg 0.1690 parça 0.1663 | lr 9.9e-04 | 98s
+Epoch   4 | train 1.7335 acc 0.405 | val 2.1224 seg 0.2007 parça 0.2037 | lr 9.9e-04 | 96s
+Epoch   5 | train 1.6822 acc 0.444 | val 1.7457 seg 0.3636 parça 0.3775 | lr 9.7e-04 | 96s
+Epoch   6 | train 1.6246 acc 0.477 | val 1.5014 seg 0.5027 parça 0.5350 | lr 9.6e-04 | 96s
+Epoch   7 | train 1.5775 acc 0.504 | val 1.3872 seg 0.5516 parça 0.5875 | lr 9.4e-04 | 98s
+Epoch   8 | train 1.5359 acc 0.522 | val 1.3307 seg 0.5705 parça 0.6075 | lr 9.2e-04 | 96s
+Epoch   9 | train 1.5091 acc 0.538 | val 1.2908 seg 0.5821 parça 0.6262 | lr 9.0e-04 | 96s
+Epoch  10 | train 1.4800 acc 0.552 | val 1.2646 seg 0.5868 parça 0.6350 | lr 8.7e-04 | 97s
+Epoch  11 | train 1.4518 acc 0.567 | val 1.2463 seg 0.5878 parça 0.6288 | lr 8.5e-04 | 109s
+Epoch  12 | train 1.4300 acc 0.575 | val 1.2295 seg 0.5901 parça 0.6338 | lr 8.2e-04 | 100s
+Epoch  13 | train 1.4073 acc 0.585 | val 1.2169 seg 0.5908 parça 0.6312 | lr 7.8e-04 | 94s
+Epoch  14 | train 1.3865 acc 0.595 | val 1.2138 seg 0.5915 parça 0.6312 | lr 7.5e-04 | 93s
+Epoch  15 | train 1.3665 acc 0.605 | val 1.2122 seg 0.5911 parça 0.6388 | lr 7.1e-04 | 94s
+Epoch  16 | train 1.3453 acc 0.614 | val 1.2135 seg 0.5904 parça 0.6325 | lr 6.8e-04 | 100s
+Epoch  17 | train 1.3259 acc 0.624 | val 1.2120 seg 0.5935 parça 0.6275 | lr 6.4e-04 | 96s
+Epoch  18 | train 1.3127 acc 0.630 | val 1.2115 seg 0.5891 parça 0.6325 | lr 6.0e-04 | 96s
+Epoch  19 | train 1.3005 acc 0.636 | val 1.2141 seg 0.5903 parça 0.6338 | lr 5.6e-04 | 98s
+Epoch  20 | train 1.2803 acc 0.644 | val 1.2155 seg 0.5881 parça 0.6288 | lr 5.2e-04 | 98s
+Epoch  21 | train 1.2645 acc 0.652 | val 1.2203 seg 0.5892 parça 0.6338 | lr 4.8e-04 | 99s
+Epoch  22 | train 1.2491 acc 0.660 | val 1.2257 seg 0.5881 parça 0.6312 | lr 4.4e-04 | 97s
+Epoch  23 | train 1.2372 acc 0.665 | val 1.2364 seg 0.5858 parça 0.6225 | lr 4.0e-04 | 94s
+Epoch  24 | train 1.2216 acc 0.673 | val 1.2425 seg 0.5824 parça 0.6225 | lr 3.6e-04 | 94s
+Epoch  25 | train 1.2051 acc 0.681 | val 1.2454 seg 0.5811 parça 0.6275 | lr 3.2e-04 | 94s
+Epoch  26 | train 1.1927 acc 0.688 | val 1.2494 seg 0.5821 parça 0.6250 | lr 2.9e-04 | 95s
+Epoch  27 | train 1.1823 acc 0.692 | val 1.2567 seg 0.5790 parça 0.6188 | lr 2.5e-04 | 95s
+Epoch  28 | train 1.1691 acc 0.698 | val 1.2622 seg 0.5766 parça 0.6225 | lr 2.2e-04 | 95s
+Epoch  29 | train 1.1589 acc 0.702 | val 1.2700 seg 0.5754 parça 0.6200 | lr 1.8e-04 | 95s
+Epoch  30 | train 1.1514 acc 0.708 | val 1.2742 seg 0.5742 parça 0.6225 | lr 1.5e-04 | 95s
+Epoch  31 | train 1.1391 acc 0.713 | val 1.2786 seg 0.5732 parça 0.6312 | lr 1.3e-04 | 100s
+Epoch  32 | train 1.1315 acc 0.716 | val 1.2831 seg 0.5733 parça 0.6262 | lr 1.0e-04 | 98s
+Epoch  33 | train 1.1247 acc 0.718 | val 1.2875 seg 0.5716 parça 0.6225 | lr 7.7e-05 | 96s
+Epoch  34 | train 1.1205 acc 0.720 | val 1.2935 seg 0.5684 parça 0.6250 | lr 5.7e-05 | 101s
+Epoch  35 | train 1.1144 acc 0.723 | val 1.2961 seg 0.5676 parça 0.6200 | lr 4.0e-05 | 97s
+Epoch  36 | train 1.1132 acc 0.725 | val 1.2990 seg 0.5667 parça 0.6188 | lr 2.6e-05 | 100s
+Epoch  37 | train 1.1077 acc 0.728 | val 1.2997 seg 0.5669 parça 0.6188 | lr 1.5e-05 | 98s
+Epoch  38 | train 1.1052 acc 0.727 | val 1.3033 seg 0.5661 parça 0.6175 | lr 6.5e-06 | 96s
+Epoch  39 | train 1.1077 acc 0.728 | val 1.3036 seg 0.5660 parça 0.6138 | lr 1.6e-06 | 104s
+Epoch  40 | train 1.1062 acc 0.727 | val 1.3038 seg 0.5660 parça 0.6138 | lr 1.0e-06 | 103s
+Eğitim bitti. En iyi doğrulama skoru 0.6149

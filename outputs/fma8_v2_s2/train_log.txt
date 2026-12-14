@@ -1,0 +1,25 @@
+Namespace(dataset='fma_small', features=None, run='fma8_v2_s2', arch='cnn', width=32, epochs=40, batch_size=64, lr=0.001, weight_decay=0.01, ema=0.999, mixup=0.0, random_crop=False, seed=2, max_steps=0, patience=10, resume=True)
+parametre 1,306,024 | cihaz cuda
+Epoch   1 | train 2.5509 acc 0.189 | val 2.0794 seg 0.1380 parça 0.1300 | lr 1.0e-03 | 104s
+Epoch   2 | train 1.8891 acc 0.301 | val 2.1040 seg 0.1556 parça 0.1512 | lr 1.0e-03 | 99s
+Epoch   3 | train 1.8019 acc 0.358 | val 2.2117 seg 0.1792 parça 0.1837 | lr 9.9e-04 | 97s
+Epoch   4 | train 1.7419 acc 0.401 | val 2.0992 seg 0.1982 parça 0.1975 | lr 9.9e-04 | 99s
+Epoch   5 | train 1.6829 acc 0.447 | val 1.7529 seg 0.3590 parça 0.3700 | lr 9.7e-04 | 99s
+Epoch   6 | train 1.6342 acc 0.471 | val 1.5011 seg 0.5097 parça 0.5375 | lr 9.6e-04 | 100s
+Epoch   7 | train 1.5960 acc 0.496 | val 1.3808 seg 0.5558 parça 0.5925 | lr 9.4e-04 | 99s
+Epoch   8 | train 1.5589 acc 0.516 | val 1.3257 seg 0.5725 parça 0.6088 | lr 9.2e-04 | 100s
+Epoch   9 | train 1.5255 acc 0.531 | val 1.2829 seg 0.5871 parça 0.6275 | lr 9.0e-04 | 98s
+Epoch  10 | train 1.4958 acc 0.544 | val 1.2597 seg 0.5856 parça 0.6275 | lr 8.7e-04 | 99s
+Epoch  11 | train 1.4615 acc 0.561 | val 1.2389 seg 0.5911 parça 0.6325 | lr 8.5e-04 | 98s
+Epoch  12 | train 1.4423 acc 0.570 | val 1.2281 seg 0.5884 parça 0.6300 | lr 8.2e-04 | 98s
+Epoch  13 | train 1.4166 acc 0.580 | val 1.2169 seg 0.5907 parça 0.6312 | lr 7.8e-04 | 95s
+Epoch  14 | train 1.3975 acc 0.593 | val 1.2151 seg 0.5912 parça 0.6238 | lr 7.5e-04 | 95s
+Epoch  15 | train 1.3804 acc 0.599 | val 1.2142 seg 0.5900 parça 0.6275 | lr 7.1e-04 | 98s
+Epoch  16 | train 1.3569 acc 0.611 | val 1.2115 seg 0.5889 parça 0.6312 | lr 6.8e-04 | 96s
+Epoch  17 | train 1.3386 acc 0.619 | val 1.2096 seg 0.5850 parça 0.6250 | lr 6.4e-04 | 96s
+Epoch  18 | train 1.3181 acc 0.628 | val 1.2093 seg 0.5852 parça 0.6262 | lr 6.0e-04 | 96s
+Epoch  19 | train 1.3074 acc 0.635 | val 1.2096 seg 0.5850 parça 0.6288 | lr 5.6e-04 | 97s
+Epoch  20 | train 1.2906 acc 0.641 | val 1.2159 seg 0.5815 parça 0.6288 | lr 5.2e-04 | 96s
+Epoch  21 | train 1.2723 acc 0.649 | val 1.2233 seg 0.5790 parça 0.6288 | lr 4.8e-04 | 95s
+Erken durdurma: 10 epoch boyunca iyileşme yok.
+Eğitim bitti. En iyi doğrulama skoru 0.6118

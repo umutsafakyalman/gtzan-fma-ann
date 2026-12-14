@@ -16,3 +16,20 @@ last_model.pt
 .claude/
 .DS_Store
 features_fma_log.txt
+
+# Telifli/kişisel örnek sesler (arayüz örnekleri)
+ornekler/
+
+# Deney koşularının ağırlıkları: raporlar ve grafikler repoda, ağırlıklardan yalnızca 3 ana model
+outputs/**/*.pt
+!outputs/gtzan/best_model.pt
+!outputs/fma_4sinif/best_model.pt
+!outputs/fma_8sinif/best_model.pt
+outputs/**/*.npz
+
+# Projeyle ilgisiz ödev klasörleri, sunum çıktısı, yerel asistan notları
+odev1/
+odev1_semih/
+*.pdf
+CLAUDE.md
+outputs/**/BITTI

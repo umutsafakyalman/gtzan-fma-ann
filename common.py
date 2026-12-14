@@ -6,7 +6,7 @@ import random
 import numpy as np
 import torch
 
-from model import GenreCNN
+from model import build_model
 
 
 def get_device():
@@ -104,7 +104,8 @@ def spec_augment(x, n_freq_masks=2, max_f=15, n_time_masks=2, max_t=20):
 
 def load_checkpoint(path, device="cpu"):
     ckpt = torch.load(path, map_location=device, weights_only=False)
-    model = GenreCNN(n_classes=len(ckpt["classes"]), base_channels=ckpt["width"])
+    model = build_model(ckpt.get("arch", "cnn"), len(ckpt["classes"]), ckpt["width"],
+                        ckpt.get("temporal", "none"))
     model.load_state_dict(ckpt["model"])
     model.to(device).eval()
     return model, ckpt
